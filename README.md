@@ -311,4 +311,5 @@ ISC - Libre para uso educativo y personal
 
 ¿Dudas o problemas? Revisa los README individuales de backend y frontend para más detalles.
 #   A p p - M i - C h i a - S e g u r a  
+ #   A p p - M i - C h i a - S e g u r a  
  
